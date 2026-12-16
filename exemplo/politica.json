@@ -1,0 +1,21 @@
+{
+  "politica": "Programa fictício de exemplo — reforço de matemática",
+  "custo_total": 120000,
+  "beneficiados": 600,
+  "indicadores": [
+    {
+      "nome": "Nota média de matemática",
+      "unidade": "pontos",
+      "maior_melhor": true,
+      "tratamento": {"antes": 5.0, "depois": 6.2, "n": 300, "desvio": 1.4},
+      "controle": {"antes": 5.1, "depois": 5.5, "n": 300, "desvio": 1.5}
+    },
+    {
+      "nome": "Faltas por aluno/mês",
+      "unidade": "faltas",
+      "maior_melhor": false,
+      "tratamento": {"antes": 2.4, "depois": 1.9, "n": 300, "desvio": 1.1},
+      "controle": {"antes": 2.3, "depois": 2.2, "n": 300, "desvio": 1.2}
+    }
+  ]
+}

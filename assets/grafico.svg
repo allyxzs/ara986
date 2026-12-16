@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520">
+<rect width="100%" height="100%" fill="#f3ead8"/>
+<text x="36" y="42" font-family="Georgia,serif" font-size="24" fill="#3a2f22">ARA 986 — efeito estimado × incerteza (simulação)</text>
+<text x="36" y="66" font-family="sans-serif" font-size="13" fill="#7a6a52">diferenças em diferenças de brinquedo · barra = IC95 · ponto = efeito</text>
+<text x="36" y="125" font-family="sans-serif" font-size="14" fill="#3a2f22">Livros lidos por aluno/ano</text>
+<line x1="560" y1="104" x2="560" y2="136" stroke="#3a2f22"/>
+<line x1="609.4" y1="120" x2="650.0" y2="120" stroke="#2e7d4f" stroke-width="7"/>
+<circle cx="629.7" cy="120" r="7" fill="#3a2f22"/>
+<text x="700" y="125" font-family="sans-serif" font-size="13" fill="#3a2f22">+1.40 [+0.99, +1.81]</text>
+<text x="36" y="201" font-family="sans-serif" font-size="14" fill="#3a2f22">Frequência escolar</text>
+<line x1="560" y1="180" x2="560" y2="212" stroke="#3a2f22"/>
+<line x1="595.6" y1="196" x2="650.0" y2="196" stroke="#2e7d4f" stroke-width="7"/>
+<circle cx="622.8" cy="196" r="7" fill="#3a2f22"/>
+<text x="700" y="201" font-family="sans-serif" font-size="13" fill="#3a2f22">+2.80 [+1.59, +4.01]</text>
+<text x="36" y="277" font-family="sans-serif" font-size="14" fill="#3a2f22">Evasão escolar</text>
+<line x1="560" y1="256" x2="560" y2="288" stroke="#3a2f22"/>
+<line x1="470.0" y1="272" x2="560.4" y2="272" stroke="#a67c00" stroke-width="7"/>
+<circle cx="515.2" cy="272" r="7" fill="#3a2f22"/>
+<text x="700" y="277" font-family="sans-serif" font-size="13" fill="#3a2f22">-0.60 [-1.21, +0.01]</text>
+<text x="36" y="353" font-family="sans-serif" font-size="14" fill="#3a2f22">Nota média de leitura</text>
+<line x1="560" y1="332" x2="560" y2="364" stroke="#3a2f22"/>
+<line x1="540.8" y1="348" x2="650.0" y2="348" stroke="#a67c00" stroke-width="7"/>
+<circle cx="595.4" cy="348" r="7" fill="#3a2f22"/>
+<text x="700" y="353" font-family="sans-serif" font-size="13" fill="#3a2f22">+0.20 [-0.11, +0.51]</text>
+<text x="36" y="500" font-family="sans-serif" font-size="12" fill="#7a6a52">simulação rotulada — não avalia política real</text>
+</svg>
